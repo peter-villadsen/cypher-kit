@@ -1,0 +1,25 @@
+<Window x:Class="CypherWorkbench.SchemaEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Schema Editor" Height="500" Width="650"
+        WindowStartupLocation="CenterOwner"
+        ShowInTaskbar="False">
+    <DockPanel>
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal"
+                    HorizontalAlignment="Right" Margin="12">
+            <Button Content="Reset to Default" Width="120" Margin="0,0,8,0" Click="Reset_Click"/>
+            <Button Content="Apply" Width="80" Margin="0,0,8,0" Click="Apply_Click" IsDefault="True"/>
+            <Button Content="Cancel" Width="80" IsCancel="True" Click="Cancel_Click"/>
+        </StackPanel>
+        <DockPanel Margin="12,12,12,0">
+            <TextBlock DockPanel.Dock="Top" Text="Graph Schema (JSON)" FontWeight="SemiBold"
+                       Margin="0,0,0,6"/>
+            <TextBlock DockPanel.Dock="Bottom" x:Name="ValidationText"
+                       Foreground="Red" Margin="0,6,0,0"/>
+            <TextBox x:Name="SchemaTextBox" AcceptsReturn="True" AcceptsTab="True"
+                     VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"
+                     FontFamily="Cascadia Code,Consolas,Courier New" FontSize="13"
+                     TextWrapping="NoWrap"/>
+        </DockPanel>
+    </DockPanel>
+</Window>
