@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37203.1 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherParser.Tests", "CypherParser.Tests.csproj", "{17B608EC-3AEF-D1D0-1C3C-33B19D2B0479}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherParser.Tests", "CypherParser.Tests\CypherParser.Tests.csproj", "{17B608EC-3AEF-D1D0-1C3C-33B19D2B0479}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherParser", "..\cypherparser\CypherParser.csproj", "{7682CE4B-5544-3535-09E2-D363334FA3FC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherParser", "cypherparser\CypherParser.csproj", "{7682CE4B-5544-3535-09E2-D363334FA3FC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherWorkbench", "..\CypherWorkbench\CypherWorkbench.csproj", "{1C38DE50-C479-0D23-657A-6450840C22FA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherWorkbench", "CypherWorkbench\CypherWorkbench.csproj", "{1C38DE50-C479-0D23-657A-6450840C22FA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
